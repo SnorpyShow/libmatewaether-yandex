@@ -184,5 +184,7 @@ gboolean	calc_moon_phases	(WeatherInfo *info, time_t *phases);
 
 void		free_forecast_list	(WeatherInfo *info);
 
+void yandex_start_open (WeatherInfo *info);
+
 #endif /* __WEATHER_PRIV_H_ */
 
