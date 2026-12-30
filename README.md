@@ -1,24 +1,14 @@
 # 🌤️ libmateweather-yandex
 
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}Yandex Weather provider for MATE
-Desktop`</strong>`{=html} `<br>`{=html} An alternative weather backend
-powered by the Yandex Weather GraphQL API.
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://img.shields.io/badge/status-experimental-orange?style=flat-square" alt="Experimental">`{=html}
-`<img src="https://img.shields.io/badge/platform-Linux-blue?style=flat-square" alt="Linux">`{=html}
-`<img src="https://img.shields.io/badge/language-C-555555?style=flat-square" alt="C">`{=html}
-`<img src="https://img.shields.io/badge/license-LGPL--2.1%20%2F%20GPL--2.0-blue?style=flat-square" alt="License">`{=html}
-```{=html}
-</p>
-```
+**Yandex Weather provider for MATE Desktop**
+
+An alternative weather backend powered by the Yandex Weather GraphQL
+API.
+
+![Experimental](https://img.shields.io/badge/status-experimental-orange?style=flat-square)
+![Linux](https://img.shields.io/badge/platform-Linux-blue?style=flat-square)
+![C](https://img.shields.io/badge/language-C-555555?style=flat-square)
+![License](https://img.shields.io/badge/license-LGPL--2.1%20%2F%20GPL--2.0-blue?style=flat-square)
 
 ------------------------------------------------------------------------
 
@@ -217,13 +207,3 @@ Public License v2.1 or GNU General Public License v2.0**.
 
 See the original repository and included license files for the
 applicable terms.
-
-------------------------------------------------------------------------
-
-```{=html}
-<p align="center">
-```
-Made for MATE Desktop users who want another weather source. 🌤️
-```{=html}
-</p>
-```
